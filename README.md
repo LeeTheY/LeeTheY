@@ -1,43 +1,46 @@
-<!--
-### 프로그래머스 문제
-|레벨|바로가기|상태|
-|:-:|:-:|:-:|
-|Level 1|[바로가기](Programmers/Level-1/Readme.md)|![](https://progress-bar.dev/55/?scale=55&width=500&color=babaca&suffix=/55)|
-|Level 2|[바로가기](Programmers/Level-2/Readme.md)|![](https://progress-bar.dev/7/?scale=59&width=500&color=babaca&suffix=/59)|
-|Level 3|[바로가기](Programmers/Level-3/Readme.md)|![](https://progress-bar.dev/2/?scale=40&width=500&color=babaca&suffix=/40)|
+<div align="center">
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=LeeTheY's%20GitHub&section=footer" />
+
+  <h3>
+    반갑습니다! 
+    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Clown%20Face.png" 
+         alt="Clown Face" width="25" height="25" />
+  </h3>
+
+  ---
+  
+  ## Languages / Libraries / Tools
+  ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+  ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white)
+  ![CSS](https://img.shields.io/badge/CSS-239120?style=for-the-badge&logo=css3&logoColor=white)
+
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+  ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+
+  ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+  ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+  ![Expo Go](https://img.shields.io/badge/Expo_Go-1B1F23?style=for-the-badge&logo=expo&logoColor=white)
+
+  ---
+  
+  ## GitHub Stats
+<div align="center">
+  <div style="display: flex; justify-content: space-between; width: 100%; max-width: 700px;">
+    <a href="https://github.com/anuraghazra/github-readme-stats">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeeTheY&layout=compact" />
+    </a>
+    <a href="https://github.com/anuraghazra/github-readme-stats">
+      <img src="https://github-readme-stats.vercel.app/api?username=LeeTheY&show_icons=true&hide=stars" />
+    </a>
+  </div>
+</div>
 
 
-### 백준 문제
-|주제|바로가기|상태|
-|:-:|:-:|:-:|
-|자료구조 (Data Structure)|[바로가기](BOJ/Data_Structure/Readme.md)|![](https://progress-bar.dev/4/?scale=25&width=400&color=babaca&suffix=/25)|
-|트리 (Tree)|[바로가기](BOJ/Tree/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=400&color=babaca&suffix=/0)|
-|수학 (Math)|[바로가기](BOJ/Math/Readme.md)|![](https://progress-bar.dev/4/?scale=29&width=400&color=babaca&suffix=/29)|
-|Greedy|[바로가기](BOJ/Greedy/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=400&color=babaca&suffix=/0)|
-|DP (Dynamic Programming)|[바로가기](BOJ/Dynamic_Programming/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=400&color=babaca&suffix=/0)|
-|투포인터 (Two Pointer)|[바로가기](BOJ/Two_Pointer/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=400&color=babaca&suffix=/0)|
-|구현 (Implementation)|[바로가기](BOJ/Implementation/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=400&color=babaca&suffix=/0)|
-|그래프 탐색 (Graph Traversal)|[바로가기](BOJ/Graph_Traversal/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=400&color=babaca&suffix=/0)|
--->
-
-
-<!--
-|완전탐색 (Brute Force)|[바로가기](BOJ/Brute_Force/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=500&color=babaca&suffix=/0)|
-|시뮬레이션 (Simulation)|[바로가기](BOJ/Simulation/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=500&color=babaca&suffix=/0)|
-|이분탐색 (Binary Serach)|[바로가기](BOJ/Binary_Search/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=500&color=babaca&suffix=/0)|
-|백트래킹 (Backtracking)|[바로가기](BOJ/Backtracking/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=500&color=babaca&suffix=/0)|
-|분할정복 (Divide and conquer)|[바로가기](BOJ/Divide_And_Conquer/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=500&color=babaca&suffix=/0)|
-|누적 합 (Prefix sum)|[바로가기](BOJ/Prefix_Sum/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=500&color=babaca&suffix=/0)|
-|문자열 (String)|[바로가기](BOJ/String/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=500&color=babaca&suffix=/0)|
-|최단거리 (Shortest Path)|[바로가기](BOJ/Shortest_Path/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=500&color=babaca&suffix=/0)|
-|위상정렬 (Topological Sorting)|[바로가기](BOJ/Topological_Sorting/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=500&color=babaca&suffix=/0)|
-|분리 집합 (Disjoint Set)|[바로가기](BOJ/Disjoint_Set/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=500&color=babaca&suffix=/0)|
-|최소 스패닝 트리 (Minimum Spanning Tree)|[바로가기](BOJ/Minimum_Spanning_Tree/Readme.md)|![](https://progress-bar.dev/0/?scale=0&width=500&color=babaca&suffix=/0)|
--->
-
-<!--
-### 출처
-- [https://programmers.co.kr/learn/challenges](https://programmers.co.kr/learn/challenges)
-- [https://www.acmicpc.net/](https://www.acmicpc.net/)
-- [https://github.com/tony9402/baekjoon](https://github.com/tony9402/baekjoon)
--->
+  ---
+  
+  ## BOJ
+  ![Solved.ac](http://mazassumnida.wtf/api/generate_badge?boj=peter200111)
+  ---
+</div>
