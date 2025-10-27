@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=LeeTheY's%20GitHub&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&text=LeeTheY's%20GitHub&section=footer" />
 
   <h3>
     반갑습니다! 
