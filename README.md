@@ -4,23 +4,19 @@
 
 <picture>
   <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:38BDF8,50:6366F1,100:A855F7&text=LeeTheY&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=Frontend%20%C2%B7%20Mobile%20Developer&descAlignY=58&descSize=18&animation=fadeIn"
-  />
-  <source
     media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:7DD3FC,50:818CF8,100:C084FC&text=LeeTheY&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=Frontend%20%C2%B7%20Mobile%20Developer&descAlignY=58&descSize=18&animation=fadeIn"
+    srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:7DD3FC,50:818CF8,100:C084FC&text=LeeTheY&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=Frontend%20%C2%B7%20Mobile%20%C2%B7%20AI%20Agent%20Developer&descAlignY=58&descSize=18&animation=fadeIn"
   />
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:7DD3FC,50:818CF8,100:C084FC&text=LeeTheY&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=Frontend%20%C2%B7%20Mobile%20Developer&descAlignY=58&descSize=18&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:7DD3FC,50:818CF8,100:C084FC&text=LeeTheY&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=Frontend%20%C2%B7%20Mobile%20%C2%B7%20AI%20Agent%20Developer&descAlignY=58&descSize=18&animation=fadeIn"
     alt="LeeTheY profile header"
   />
 </picture>
 
 <a href="https://git.io/typing-svg">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=6366F1&center=true&vCenter=true&width=620&lines=Building+web+and+mobile+experiences;Learning%2C+shipping%2C+and+improving;Turning+ideas+into+products"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=6366F1&center=true&vCenter=true&width=620&lines=Building+web%2C+mobile%2C+and+AI+agent+experiences;Learning%2C+shipping%2C+and+improving;Turning+ideas+into+intelligent+products"
     alt="Typing introduction"
   />
 </a>
@@ -130,10 +126,6 @@ React와 React Native를 중심으로
 <!-- Footer -->
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&height=105&color=0:A855F7,50:6366F1,100:38BDF8&section=footer"
-  />
   <source
     media="(prefers-color-scheme: light)"
     srcset="https://capsule-render.vercel.app/api?type=waving&height=105&color=0:C084FC,50:818CF8,100:7DD3FC&section=footer"
