@@ -26,7 +26,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" /><img width="410" src="assets/stack-light.svg" alt="Tech Stack. Frontend: React, Next.js, TypeScript, Vite, Figma. Backend: Node.js, FastAPI, Python, Spring Boot. AI: LangGraph, Amazon Bedrock. Data and Cloud: PostgreSQL, Supabase, DynamoDB, AWS" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" /><img width="410" src="assets/stats-light.svg" alt="GitHub Stats, 2026년 12월 23일 기준: Commits 970 (all time), Pull Requests 341 (all time), Contributions 892 (last 12 months), Contributed to 6 (repos, last year)" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg" /><img width="410" src="assets/languages-light.svg" alt="많이 쓴 언어, 2026년 12월 23일 기준: TypeScript 71.8%, JavaScript 13.3%, PLpgSQL 8.9%, Java 2.3%, Python 2.0%, Other 1.6%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/top-languages-dark.svg" /><img width="410" src="assets/top-languages-light.svg" alt="많이 쓴 언어, 2026년 12월 23일 기준: TypeScript 71.8%, JavaScript 13.3%, PLpgSQL 8.9%, Java 2.3%, Python 2.0%, Other 1.6%" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg" /><img width="410" src="assets/experience-light.svg" alt="Experience. 2026.10 – 11 서울경제신문 미래전략부 인턴. 2026.08 – 09 ODOC 기업 연계 PoC DASONI AI 개발팀장. 2026.06 – 09 강남구 혁신인재육성 아카데미 AI Agent 엔지니어 트랙" /></picture>
 
 <br />
