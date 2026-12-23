@@ -24,34 +24,14 @@
 
 ### Tech Stack
 
-**Frontend**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cts%2Cvite%2Cnodejs%2Cfastapi%2Cpython%2Cspring%2Cpostgres%2Csupabase%2Cdynamodb%2Caws%2Cgit%2Cfigma&perline=7&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Cts%2Cvite%2Cnodejs%2Cfastapi%2Cpython%2Cspring%2Cpostgres%2Csupabase%2Cdynamodb%2Caws%2Cgit%2Cfigma&perline=7&theme=light" alt="React, Next.js, TypeScript, Vite, Node.js, FastAPI, Python, Spring Boot, PostgreSQL, Supabase, DynamoDB, AWS, Git, Figma" />
+</picture>
 
-<img src="https://img.shields.io/badge/React-21262D?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/React%20Native-21262D?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-<img src="https://img.shields.io/badge/Next.js-21262D?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/TypeScript-21262D?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+<br />
 
-**Backend**
-
-<img src="https://img.shields.io/badge/Node.js-21262D?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
-<img src="https://img.shields.io/badge/Fastify-21262D?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify" />
-<img src="https://img.shields.io/badge/Python-21262D?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
-<img src="https://img.shields.io/badge/FastAPI-21262D?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Spring%20Boot-21262D?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
-
-**AI**
-
-<img src="https://img.shields.io/badge/LangGraph-21262D?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-<img src="https://img.shields.io/badge/Amazon%20Bedrock-21262D?style=for-the-badge" alt="Amazon Bedrock" />
-<img src="https://img.shields.io/badge/OpenAI%20API-21262D?style=for-the-badge" alt="OpenAI API" />
-<img src="https://img.shields.io/badge/Gemini%20API-21262D?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Gemini API" />
-
-**Data & Cloud**
-
-<img src="https://img.shields.io/badge/PostgreSQL-21262D?style=for-the-badge&logo=postgresql&logoColor=6A9BD8" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Supabase-21262D?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
-<img src="https://img.shields.io/badge/DynamoDB-21262D?style=for-the-badge" alt="DynamoDB" />
-<img src="https://img.shields.io/badge/AWS%20Lambda-21262D?style=for-the-badge" alt="AWS Lambda" />
+**AI** LangGraph · Amazon Bedrock · OpenAI API · Gemini API
 
 <br />
 
@@ -65,6 +45,21 @@
 
 <br />
 
-<a href="https://solved.ac/peter200111"><img src="https://mazassumnida.wtf/api/mini/generate_badge?boj=peter200111" alt="solved.ac 프로필" /></a>
+### GitHub Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=LeeTheY&layout=compact&langs_count=8&hide=html%2Ccss&hide_border=true&bg_color=00000000&title_color=a5b4fc&icon_color=a5b4fc&text_color=e6edf3" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LeeTheY&layout=compact&langs_count=8&hide=html%2Ccss&hide_border=true&bg_color=00000000&title_color=4f46e5&icon_color=4f46e5&text_color=1f2328" alt="공개 저장소에서 많이 쓴 언어" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=LeeTheY&show_icons=true&hide=stars%2Cissues&hide_rank=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=a5b4fc&icon_color=a5b4fc&text_color=e6edf3" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=LeeTheY&show_icons=true&hide=stars%2Cissues&hide_rank=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=4f46e5&icon_color=4f46e5&text_color=1f2328" alt="GitHub 활동 통계" />
+</picture>
+
+<br />
+
+### Algorithm
+
+<a href="https://solved.ac/peter200111"><img width="410" src="https://mazassumnida.wtf/api/v2/generate_badge?boj=peter200111" alt="solved.ac 프로필" /></a>
 
 </div>
