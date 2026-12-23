@@ -10,23 +10,14 @@
 
 무엇을 기준으로 맞다고 볼지 먼저 정하고, 고친 뒤에는 실제로 달라졌는지 확인합니다.
 
-<a href="https://leedoyeon.vercel.app"><img src="https://img.shields.io/badge/Portfolio-leedoyeon.vercel.app-6366F1?style=for-the-badge" alt="포트폴리오 사이트" /></a>
-&nbsp;
-<a href="mailto:lee-doyeon@naver.com"><img src="https://img.shields.io/badge/Email-lee--doyeon%40naver.com-24292F?style=for-the-badge" alt="이메일 보내기" /></a>
-
 </div>
 
 ## 대표 프로젝트
 
 | 프로젝트 | 어떤 서비스인가 | 맡은 역할 |
 | --- | --- | --- |
-| **[ECHO](https://leedoyeon.vercel.app/works/echo)**<br />서울경제신문 인턴 | 생성형 AI 답변에 브랜드가 얼마나 노출되는지 측정하는 서비스 | 단독 개발. 측정 설계부터 AWS 서버리스 백엔드와 화면까지 |
-| **[PEER](https://leedoyeon.vercel.app/works/peer)**<br />서울경제신문 인턴 | 기사 속 수치를 공식 통계 원문과 맞춰 보는 취재 도구 | 개발 3인의 리드. 공식 통계 수집 파이프라인 구현 |
-| **[AI LENS](https://leedoyeon.vercel.app/works/ai-lens)**<br />서울경제신문 인턴 | 생일을 넣으면 그날의 신문과 생활경제 변화를 보여 주는 뉴스 서비스 | '내 생일 타임머신' 단독 개발 |
-| **[DASONI AI](https://leedoyeon.vercel.app/works/dasoni-ai)**<br />우수 프로젝트상 | AI 페르소나와 대화하고 편지를 주고받는 서비스 | 개발팀장. 대화 문맥과 일관성, 편지, 프롬프트 버전 관리 |
-| **[나의 여름방학 일기](https://leedoyeon.vercel.app/works/summer-diary)**<br />토스 미니앱 출시 · [코드](https://github.com/TossHackathonTMD/SummerVacationDiary) | 사진과 짧은 글로 AI 그림일기를 만들어 주는 미니앱 | 팀장(6인). 연속 기록 서버, AI 검사 통합, 사용량 동시성 처리 |
-
-회사와 팀 프로젝트는 비공개 저장소가 많습니다. 문제를 어떻게 찾고 고쳤는지는 [문제 해결 기록](https://leedoyeon.vercel.app/cases)에 정리했습니다.
+| **[ECHO](https://echo.sedaily.ai)**<br />서울경제신문 인턴 | 생성형 AI 답변에 브랜드가 얼마나 노출되는지 측정하는 서비스 | 단독 개발. 측정 설계부터 AWS 서버리스 백엔드와 화면까지 |
+| **[나의 여름방학 일기](https://github.com/TossHackathonTMD/SummerVacationDiary)**<br />토스 미니앱 출시 | 사진과 짧은 글로 AI 그림일기를 만들어 주는 미니앱 | 팀장(6인). 연속 기록 서버, AI 검사 통합, 사용량 동시성 처리 |
 
 ## 기술
 
