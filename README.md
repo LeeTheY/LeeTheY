@@ -1,47 +1,70 @@
 <div align="center">
 
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:7DD3FC,50:818CF8,100:C084FC&text=Doyeon%20Lee&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=AI%20%C2%B7%20Full-Stack%20Developer&descAlignY=58&descSize=18"
-  alt="이도연, AI·풀스택 개발자"
-/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <img width="100%" src="assets/header-light.svg" alt="이도연, AI·풀스택 개발자. AI 기능이 들어간 웹 서비스를 화면부터 서버까지 만드는 개발자입니다" />
+</picture>
 
-### AI 기능이 들어간 웹 서비스를 화면부터 서버까지 만드는 개발자입니다
+<br />
+<br />
 
-무엇을 기준으로 맞다고 볼지 먼저 정하고, 고친 뒤에는 실제로 달라졌는지 확인합니다.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg" />
+  <img src="assets/typing-light.svg" alt="Define what correct means first. Build it from screen to server. Then check that it really changed." />
+</picture>
+
+<br />
+
+### Selected Projects
+
+<a href="https://echo.sedaily.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/echo-dark.svg" /><img width="410" src="assets/echo-light.svg" alt="ECHO, 생성형 AI 답변에 브랜드가 얼마나 노출되는지 측정하는 서비스. 단독 개발" /></picture></a>
+<a href="https://github.com/TossHackathonTMD/SummerVacationDiary"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/summer-diary-dark.svg" /><img width="410" src="assets/summer-diary-light.svg" alt="나의 여름방학 일기, AI 그림일기 토스 미니앱. 팀장" /></picture></a>
+
+<br />
+
+### Tech Stack
+
+**Frontend**
+
+<img src="https://img.shields.io/badge/React-21262D?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/React%20Native-21262D?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+<img src="https://img.shields.io/badge/Next.js-21262D?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/TypeScript-21262D?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+
+**Backend**
+
+<img src="https://img.shields.io/badge/Node.js-21262D?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+<img src="https://img.shields.io/badge/Fastify-21262D?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify" />
+<img src="https://img.shields.io/badge/Python-21262D?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-21262D?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Spring%20Boot-21262D?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
+
+**AI**
+
+<img src="https://img.shields.io/badge/LangGraph-21262D?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+<img src="https://img.shields.io/badge/Amazon%20Bedrock-21262D?style=for-the-badge" alt="Amazon Bedrock" />
+<img src="https://img.shields.io/badge/OpenAI%20API-21262D?style=for-the-badge" alt="OpenAI API" />
+<img src="https://img.shields.io/badge/Gemini%20API-21262D?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Gemini API" />
+
+**Data & Cloud**
+
+<img src="https://img.shields.io/badge/PostgreSQL-21262D?style=for-the-badge&logo=postgresql&logoColor=6A9BD8" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Supabase-21262D?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
+<img src="https://img.shields.io/badge/DynamoDB-21262D?style=for-the-badge" alt="DynamoDB" />
+<img src="https://img.shields.io/badge/AWS%20Lambda-21262D?style=for-the-badge" alt="AWS Lambda" />
+
+<br />
+
+### Experience
+
+<table>
+  <tr><td><code>2026.10&nbsp;~&nbsp;11</code></td><td><b>서울경제신문</b> 미래전략부 인턴</td></tr>
+  <tr><td><code>2026.08&nbsp;~&nbsp;09</code></td><td><b>ODOC 기업 연계 PoC</b> DASONI AI 개발팀장</td></tr>
+  <tr><td><code>2026.06&nbsp;~&nbsp;09</code></td><td><b>강남구 혁신인재육성 아카데미</b> AI Agent 엔지니어 트랙</td></tr>
+</table>
+
+<br />
+
+<a href="https://solved.ac/peter200111"><img src="https://mazassumnida.wtf/api/mini/generate_badge?boj=peter200111" alt="solved.ac 프로필" /></a>
 
 </div>
-
-## 대표 프로젝트
-
-| 프로젝트 | 어떤 서비스인가 | 맡은 역할 |
-| --- | --- | --- |
-| **[ECHO](https://echo.sedaily.ai)**<br />서울경제신문 인턴 | 생성형 AI 답변에 브랜드가 얼마나 노출되는지 측정하는 서비스 | 단독 개발. 측정 설계부터 AWS 서버리스 백엔드와 화면까지 |
-| **[나의 여름방학 일기](https://github.com/TossHackathonTMD/SummerVacationDiary)**<br />토스 미니앱 출시 | 사진과 짧은 글로 AI 그림일기를 만들어 주는 미니앱 | 팀장(6인). 연속 기록 서버, AI 검사 통합, 사용량 동시성 처리 |
-
-## 기술
-
-| 분야 | 사용한 기술 |
-| --- | --- |
-| **Frontend** | React, React Native, Next.js, TypeScript |
-| **Backend** | Node.js, Fastify, Express, Python, FastAPI, Spring Boot |
-| **AI** | LangGraph, Amazon Bedrock, OpenAI API, Gemini API, 프롬프트 설계·평가 |
-| **Data · Cloud** | PostgreSQL, Supabase, DynamoDB, AWS Lambda |
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,python,fastapi,postgres,supabase,dynamodb,aws&theme=light" alt="주로 쓰는 기술 아이콘" />
-
-## 경력과 활동
-
-- **2026.10 – 2026.11** 서울경제신문 미래전략부 인턴
-- **2026.08 – 2026.09** ODOC 기업 연계 PoC, DASONI AI 개발팀장
-- **2026.06 – 2026.09** 강남구 혁신인재육성 아카데미 AI Agent 엔지니어 트랙
-
-## 알고리즘
-
-<a href="https://solved.ac/peter200111"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=peter200111" alt="solved.ac 프로필" /></a>
-
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=105&color=0:C084FC,50:818CF8,100:7DD3FC&section=footer"
-  alt=""
-/>
