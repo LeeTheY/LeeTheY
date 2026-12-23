@@ -31,7 +31,7 @@
 
 <br />
 
-**AI** LangGraph · Amazon Bedrock · OpenAI API · Gemini API
+**AI** LangGraph · Amazon Bedrock
 
 <br />
 
@@ -48,12 +48,12 @@
 ### GitHub Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=LeeTheY&layout=compact&langs_count=8&hide=html%2Ccss&hide_border=true&bg_color=00000000&title_color=a5b4fc&icon_color=a5b4fc&text_color=e6edf3" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LeeTheY&layout=compact&langs_count=8&hide=html%2Ccss&hide_border=true&bg_color=00000000&title_color=4f46e5&icon_color=4f46e5&text_color=1f2328" alt="공개 저장소에서 많이 쓴 언어" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg" />
+  <img align="middle" width="410" src="assets/languages-light.svg" alt="많이 쓴 언어, 2026년 12월 23일 기준: TypeScript 71.8%, JavaScript 13.3%, PLpgSQL 8.9%, Java 2.3%, Python 2.0%, Other 1.6%" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=LeeTheY&show_icons=true&hide=stars%2Cissues&hide_rank=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=a5b4fc&icon_color=a5b4fc&text_color=e6edf3" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=LeeTheY&show_icons=true&hide=stars%2Cissues&hide_rank=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=4f46e5&icon_color=4f46e5&text_color=1f2328" alt="GitHub 활동 통계" />
+  <img align="middle" height="170" src="https://github-stats-extended.vercel.app/api?username=LeeTheY&show_icons=true&hide=stars%2Cissues&hide_rank=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=4f46e5&icon_color=4f46e5&text_color=1f2328" alt="GitHub 활동 통계" />
 </picture>
 
 <br />
